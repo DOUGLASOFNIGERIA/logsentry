@@ -1,0 +1,85 @@
+LogSentry - authentication log parser
+======================================
+Reading: C:\Users\hp\Desktop\LogSentry\sample_auth.log
+
+[OK]   2026-11-30 08:01:05 | alice    | 192.168.1.10    | SUCCESS
+[OK]   2026-11-30 08:03:12 | bob      | 192.168.1.11    | SUCCESS
+[OK]   2026-11-30 08:05:44 | carol    | 192.168.1.12    | FAILED
+[OK]   2026-11-30 08:06:02 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 08:10:31 | dave     | 192.168.1.13    | SUCCESS
+[OK]   2026-11-30 08:12:09 | erin     | 192.168.1.14    | FAILED
+[OK]   2026-11-30 08:12:55 | erin     | 192.168.1.14    | SUCCESS
+[OK]   2026-11-30 08:15:27 | frank    | 192.168.1.15    | SUCCESS
+[OK]   2026-11-30 08:17:40 | grace    | 192.168.1.16    | FAILED
+[OK]   2026-11-30 08:18:03 | grace    | 192.168.1.16    | SUCCESS
+[SKIP] line 11: 2026-11-30 08:19:00 | user= | ip=192.168.1.20 | status=FAILED
+[OK]   2026-11-30 08:20:18 | heidi    | 192.168.1.17    | SUCCESS
+[OK]   2026-11-30 08:24:52 | alice    | 192.168.1.10    | FAILED
+[OK]   2026-11-30 08:25:10 | alice    | 192.168.1.10    | SUCCESS
+[OK]   2026-11-30 08:31:37 | bob      | 192.168.1.11    | FAILED
+[OK]   2026-11-30 08:32:01 | bob      | 192.168.1.11    | SUCCESS
+[OK]   2026-11-30 08:35:44 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 08:40:12 | dave     | 192.168.1.13    | FAILED
+[OK]   2026-11-30 08:40:59 | dave     | 192.168.1.13    | FAILED
+[OK]   2026-11-30 08:41:33 | dave     | 192.168.1.13    | SUCCESS
+[OK]   2026-11-30 08:45:07 | erin     | 192.168.1.14    | SUCCESS
+[OK]   2026-11-30 08:50:26 | frank    | 192.168.1.15    | FAILED
+[OK]   2026-11-30 08:51:02 | frank    | 192.168.1.15    | SUCCESS
+[OK]   2026-11-30 08:55:49 | grace    | 192.168.1.16    | SUCCESS
+[OK]   2026-11-30 09:00:11 | heidi    | 192.168.1.17    | FAILED
+[OK]   2026-11-30 09:01:05 | heidi    | 192.168.1.17    | SUCCESS
+[SKIP] line 27: 2026-11-30 09:02:13 - user=bob - ip=192.168.1.11 - status=SUCCESS
+[OK]   2026-11-30 09:05:01 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:09 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:17 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:25 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:33 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:41 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:49 | alice    | 192.168.1.66    | FAILED
+[OK]   2026-11-30 09:05:57 | alice    | 192.168.1.66    | SUCCESS
+[OK]   2026-11-30 09:12:14 | bob      | 192.168.1.11    | SUCCESS
+[OK]   2026-11-30 09:18:22 | carol    | 192.168.1.12    | FAILED
+[OK]   2026-11-30 09:18:48 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 09:25:36 | dave     | 192.168.1.13    | SUCCESS
+[OK]   2026-11-30 09:33:03 | erin     | 192.168.1.14    | FAILED
+[OK]   2026-11-30 09:33:41 | erin     | 192.168.1.14    | SUCCESS
+[OK]   2026-11-30 09:41:19 | frank    | 192.168.1.15    | SUCCESS
+[SKIP] line 43: WARNING: log rotation completed
+[OK]   2026-11-30 09:48:55 | grace    | 192.168.1.16    | FAILED
+[OK]   2026-11-30 09:49:30 | grace    | 192.168.1.16    | SUCCESS
+[OK]   2026-11-30 09:55:02 | heidi    | 192.168.1.17    | SUCCESS
+[OK]   2026-11-30 10:02:44 | alice    | 192.168.1.10    | SUCCESS
+[OK]   2026-11-30 10:10:08 | bob      | 192.168.1.11    | FAILED
+[OK]   2026-11-30 10:10:44 | bob      | 192.168.1.11    | SUCCESS
+[OK]   2026-11-30 10:18:31 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 10:25:59 | dave     | 192.168.1.13    | FAILED
+[OK]   2026-11-30 10:26:27 | dave     | 192.168.1.13    | FAILED
+[OK]   2026-11-30 10:27:01 | dave     | 192.168.1.13    | FAILED
+[OK]   2026-11-30 10:27:35 | dave     | 192.168.1.13    | SUCCESS
+[OK]   2026-11-30 10:35:12 | erin     | 192.168.1.14    | SUCCESS
+[OK]   2026-11-30 10:42:50 | frank    | 192.168.1.15    | FAILED
+[OK]   2026-11-30 10:43:22 | frank    | 192.168.1.15    | SUCCESS
+[OK]   2026-11-30 10:50:05 | grace    | 192.168.1.16    | SUCCESS
+[SKIP] line 59: 2026-11-30 10:55:00 | user=carol | ip=unknown | status=FAILED
+[OK]   2026-11-30 10:58:37 | heidi    | 192.168.1.17    | FAILED
+[OK]   2026-11-30 10:59:11 | heidi    | 192.168.1.17    | SUCCESS
+[OK]   2026-11-30 11:06:48 | alice    | 192.168.1.10    | SUCCESS
+[OK]   2026-11-30 11:14:16 | bob      | 192.168.1.11    | SUCCESS
+[OK]   2026-11-30 11:21:54 | carol    | 192.168.1.12    | FAILED
+[OK]   2026-11-30 11:22:30 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 11:30:08 | dave     | 192.168.1.13    | SUCCESS
+[OK]   2026-11-30 11:37:46 | erin     | 192.168.1.14    | FAILED
+[OK]   2026-11-30 11:38:20 | erin     | 192.168.1.14    | SUCCESS
+
+Summary
+-------
+Total lines read    : 68
+Valid entries       : 64
+Malformed (skipped) : 4
+Successful logins   : 37
+Failed logins       : 27
+
+Suspicious IPs (5+ failed logins)
+-----------------------------------
+192.168.1.66    7 failed attempt(s)
+192.168.1.13    5 failed attempt(s)
