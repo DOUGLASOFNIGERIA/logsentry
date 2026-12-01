@@ -9,8 +9,8 @@ lines are counted and skipped instead of crashing the parser.
 
 ## Legal and ethical note
 
-**Scanning or attacking systems you do not own or have written permission to
-test is illegal.** This project uses only generated sample logs. It analyses
+**Scanning or attacking systems you do not own or have written permission to test is illegal.**
+This project uses only generated sample logs. It analyses
 only `sample_auth.log`, a synthetic log file created for this exercise. It
 makes no network connections, does not scan anything, and does not test any
 real system.
@@ -132,6 +132,10 @@ $valid.Count
 | Failed logins | 27 |
 
 `64 valid + 4 malformed = 68 total`, and `37 success + 27 failed = 64 valid`.
+
+A naive `split("|")` count reports 29 `FAILED` strings because two malformed
+lines also end in `status=FAILED`. The anchored regex rejects those lines,
+which is why the correct failed count is 27.
 
 ## How the regex works
 
