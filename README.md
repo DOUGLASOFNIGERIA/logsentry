@@ -9,9 +9,9 @@ lines are counted and skipped instead of crashing the parser.
 
 ## Legal and ethical note
 
-**Scanning or attacking systems you do not own, or do not have written
-permission to test, is illegal.** This project analyses only
-`sample_auth.log`, a synthetic log file generated for this exercise. It
+**Scanning or attacking systems you do not own or have written permission to
+test is illegal.** This project uses only generated sample logs. It analyses
+only `sample_auth.log`, a synthetic log file created for this exercise. It
 makes no network connections, does not scan anything, and does not test any
 real system.
 
@@ -36,7 +36,8 @@ LogSentry/
 ├── logsentry.py       # parser and summary
 ├── demo_output.txt    # saved output from a real run
 ├── README.md
-└── LINKEDIN_POST.md   # suggested caption and posting checklist
+├── LINKEDIN_POST.md   # suggested caption and posting checklist
+└── .gitignore
 ```
 
 ## Log format
@@ -177,6 +178,7 @@ Completed: `argparse` accepts an optional `logfile` path, plus `--quiet` and
 - [x] Malformed lines are counted and skipped without crashing.
 - [x] README contains the legal and ethical note.
 - [x] Stretch goal: `argparse` support.
+- [x] Local Git repository initialized and committed on `main`.
 - [ ] Push this folder to GitHub (needs your GitHub account).
 - [ ] Post the demo on LinkedIn and submit the post link (see
       `LINKEDIN_POST.md`).

@@ -5,14 +5,11 @@ accounts, so they cannot be completed for you.
 
 ## 1. Push the project to GitHub
 
-Create an empty repository named `logsentry` (or similar), then run from
-this folder:
+A local Git repository is already initialized and committed on the `main`
+branch. Create an **empty** repository named `logsentry` on GitHub (do not
+add a README, .gitignore, or license), then run from this folder:
 
 ```bash
-git init
-git add .
-git commit -m "Week 1: LogSentry authentication log parser"
-git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/logsentry.git
 git push -u origin main
 ```
