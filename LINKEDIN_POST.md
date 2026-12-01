@@ -2,11 +2,11 @@
 
 GitHub repo: **https://github.com/DOUGLASOFNIGERIA/logsentry**
 
-The three demo images are ready in `screenshots/`:
+The three demo images are ready in `screenshots/week1/`:
 
-- `screenshots/01-code.png`
-- `screenshots/02-parsing.png`
-- `screenshots/03-summary.png`
+- `screenshots/week1/01-code.png`
+- `screenshots/week1/02-parsing.png`
+- `screenshots/week1/03-summary.png`
 
 ## 1. GitHub (done)
 
@@ -22,7 +22,7 @@ git push
 
 1. Open https://www.linkedin.com/feed/ and start a post.
 2. Copy the caption from `linkedin_caption.txt`.
-3. Upload the three PNGs from `screenshots/`.
+3. Upload the three PNGs from `screenshots/week1/`.
 4. Tag `@SkillMe`.
 5. Click **Post**.
 

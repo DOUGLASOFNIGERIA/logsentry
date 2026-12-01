@@ -71,9 +71,10 @@ LogSentry/
 ├── pytest.ini
 ├── requirements-dev.txt
 ├── screenshots/
-│   ├── 01-code.png               # Week 1
-│   ├── 02-parsing.png            # Week 1
-│   ├── 03-summary.png            # Week 1
+│   ├── week1/
+│   │   ├── 01-code.png
+│   │   ├── 02-parsing.png
+│   │   └── 03-summary.png
 │   └── week2/
 │       ├── 01-config.png
 │       ├── 02-detection.png
@@ -87,6 +88,9 @@ LogSentry/
 ├── linkedin_share_url_week2.txt  # Week 2
 └── .gitignore
 ```
+
+Screenshots are grouped by internship week: `screenshots/week1/`,
+`screenshots/week2/`, and so on for later weeks.
 
 ## Log format
 
