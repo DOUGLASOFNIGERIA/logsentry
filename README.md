@@ -2,6 +2,8 @@
 
 Week 1 project for the SkillMe remote cybersecurity internship.
 
+**Repository:** https://github.com/DOUGLASOFNIGERIA/logsentry
+
 `logsentry.py` reads an authentication log line by line, extracts the
 timestamp, username, IP address, and status with a regular expression,
 stores every valid line as a dictionary, and prints a summary. Malformed
@@ -35,8 +37,10 @@ LogSentry/
 ├── sample_auth.log    # synthetic log: 64 valid lines + 4 malformed lines
 ├── logsentry.py       # parser and summary
 ├── demo_output.txt    # saved output from a real run
+├── screenshots/       # demo images for the LinkedIn post
 ├── README.md
-├── LINKEDIN_POST.md   # suggested caption and posting checklist
+├── LINKEDIN_POST.md   # posting checklist
+├── linkedin_caption.txt
 └── .gitignore
 ```
 
@@ -183,6 +187,7 @@ Completed: `argparse` accepts an optional `logfile` path, plus `--quiet` and
 - [x] README contains the legal and ethical note.
 - [x] Stretch goal: `argparse` support.
 - [x] Local Git repository initialized and committed on `main`.
-- [ ] Push this folder to GitHub (needs your GitHub account).
+- [x] Pushed to GitHub: https://github.com/DOUGLASOFNIGERIA/logsentry
+- [x] Demo screenshots generated in `screenshots/`.
 - [ ] Post the demo on LinkedIn and submit the post link (see
       `LINKEDIN_POST.md`).

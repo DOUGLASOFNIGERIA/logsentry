@@ -1,40 +1,32 @@
 # LinkedIn submission
 
-The project is ready. These last steps need your own GitHub and LinkedIn
-accounts, so they cannot be completed for you.
+GitHub repo: **https://github.com/DOUGLASOFNIGERIA/logsentry**
 
-## 1. Push the project to GitHub
+The three demo images are ready in `screenshots/`:
 
-A local Git repository is already initialized and committed on the `main`
-branch. Create an **empty** repository named `logsentry` on GitHub (do not
-add a README, .gitignore, or license), then run from this folder:
+- `screenshots/01-code.png`
+- `screenshots/02-parsing.png`
+- `screenshots/03-summary.png`
 
-```bash
-git remote add origin https://github.com/YOUR-USERNAME/logsentry.git
-git push -u origin main
-```
+## 1. GitHub (done)
 
-## 2. Capture 2-3 screenshots or a 30-60 second demo
-
-Good screenshot set:
-
-1. The project folder / `logsentry.py` open in an editor.
-2. A terminal running `python logsentry.py`, showing parsed `[OK]` and
-   `[SKIP]` lines.
-3. The summary at the bottom, especially the suspicious IPs section.
-
-To make the demo repeatable, run:
+The project is already published. To push future changes:
 
 ```bash
-python logsentry.py
-python logsentry.py --quiet
+git add .
+git commit -m "Describe the change"
+git push
 ```
 
-The saved run in `demo_output.txt` can also be opened for a quick capture.
+## 2. Post on LinkedIn
 
-## 3. Post on LinkedIn
+1. Open https://www.linkedin.com/feed/ and start a post.
+2. Copy the caption from `linkedin_caption.txt`.
+3. Upload the three PNGs from `screenshots/`.
+4. Tag `@SkillMe`.
+5. Click **Post**.
 
-Suggested caption (from the task):
+Suggested caption:
 
 > 🚀 Week 1 of my remote cybersecurity internship at @SkillMe is done! Here's my milestone for 'LogSentry: Brute-force Login Detector'.
 >
@@ -45,14 +37,13 @@ Suggested caption (from the task):
 >
 > Here's a quick demo of it running 👇
 >
+> GitHub: https://github.com/DOUGLASOFNIGERIA/logsentry
+>
 > We're hiring tech interns. Apply for the remote cybersecurity internship at SkillMe: https://www.skill-me-intern.in/internships/cybersecurity?utm_source=linkedin&utm_medium=student_post&utm_campaign=week1&utm_content=cyber
 >
 > #SkillMe #CybersecurityInternship #Internship #CyberSecurity #BuildInPublic #LearningByDoing #TechInternship
 
-Put the GitHub repository link in the post or in the first comment. Tag
-`@SkillMe`.
+## 3. Submit the post link
 
-## 4. Submit the post link
-
-On your LinkedIn post, click `...` → **Copy link to post**, then paste that
-URL into the internship dashboard and submit it for review.
+On your published LinkedIn post, click `...` → **Copy link to post**, then
+paste that URL into the internship dashboard and submit it for review.
