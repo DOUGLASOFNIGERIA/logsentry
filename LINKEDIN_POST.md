@@ -26,6 +26,15 @@ git push
 4. Tag `@SkillMe`.
 5. Click **Post**.
 
+Tip: `linkedin_share_url.txt` contains a composer URL with the caption
+already filled in. Open it from PowerShell with:
+
+```powershell
+Start-Process (Get-Content .\linkedin_share_url.txt)
+```
+
+If LinkedIn ignores the prefilled text, paste the caption manually.
+
 Suggested caption:
 
 > 🚀 Week 1 of my remote cybersecurity internship at @SkillMe is done! Here's my milestone for 'LogSentry: Brute-force Login Detector'.

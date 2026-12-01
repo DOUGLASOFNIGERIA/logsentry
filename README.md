@@ -41,6 +41,7 @@ LogSentry/
 ├── README.md
 ├── LINKEDIN_POST.md   # posting checklist
 ├── linkedin_caption.txt
+├── linkedin_share_url.txt
 └── .gitignore
 ```
 
