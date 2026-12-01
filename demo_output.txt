@@ -40,11 +40,17 @@ Reading: C:\Users\hp\Desktop\LogSentry\sample_auth.log
 [OK]   2026-11-30 09:12:14 | bob      | 192.168.1.11    | SUCCESS
 [OK]   2026-11-30 09:18:22 | carol    | 192.168.1.12    | FAILED
 [OK]   2026-11-30 09:18:48 | carol    | 192.168.1.12    | SUCCESS
+[OK]   2026-11-30 09:20:03 | alice    | 192.168.1.77    | FAILED
+[OK]   2026-11-30 09:20:15 | bob      | 192.168.1.77    | FAILED
+[OK]   2026-11-30 09:20:27 | carol    | 192.168.1.77    | FAILED
+[OK]   2026-11-30 09:20:39 | dave     | 192.168.1.77    | FAILED
+[OK]   2026-11-30 09:20:51 | erin     | 192.168.1.77    | FAILED
+[OK]   2026-11-30 09:21:03 | alice    | 192.168.1.77    | FAILED
 [OK]   2026-11-30 09:25:36 | dave     | 192.168.1.13    | SUCCESS
 [OK]   2026-11-30 09:33:03 | erin     | 192.168.1.14    | FAILED
 [OK]   2026-11-30 09:33:41 | erin     | 192.168.1.14    | SUCCESS
 [OK]   2026-11-30 09:41:19 | frank    | 192.168.1.15    | SUCCESS
-[SKIP] line 43: WARNING: log rotation completed
+[SKIP] line 49: WARNING: log rotation completed
 [OK]   2026-11-30 09:48:55 | grace    | 192.168.1.16    | FAILED
 [OK]   2026-11-30 09:49:30 | grace    | 192.168.1.16    | SUCCESS
 [OK]   2026-11-30 09:55:02 | heidi    | 192.168.1.17    | SUCCESS
@@ -60,7 +66,7 @@ Reading: C:\Users\hp\Desktop\LogSentry\sample_auth.log
 [OK]   2026-11-30 10:42:50 | frank    | 192.168.1.15    | FAILED
 [OK]   2026-11-30 10:43:22 | frank    | 192.168.1.15    | SUCCESS
 [OK]   2026-11-30 10:50:05 | grace    | 192.168.1.16    | SUCCESS
-[SKIP] line 59: 2026-11-30 10:55:00 | user=carol | ip=unknown | status=FAILED
+[SKIP] line 65: 2026-11-30 10:55:00 | user=carol | ip=unknown | status=FAILED
 [OK]   2026-11-30 10:58:37 | heidi    | 192.168.1.17    | FAILED
 [OK]   2026-11-30 10:59:11 | heidi    | 192.168.1.17    | SUCCESS
 [OK]   2026-11-30 11:06:48 | alice    | 192.168.1.10    | SUCCESS
@@ -70,16 +76,36 @@ Reading: C:\Users\hp\Desktop\LogSentry\sample_auth.log
 [OK]   2026-11-30 11:30:08 | dave     | 192.168.1.13    | SUCCESS
 [OK]   2026-11-30 11:37:46 | erin     | 192.168.1.14    | FAILED
 [OK]   2026-11-30 11:38:20 | erin     | 192.168.1.14    | SUCCESS
+[OK]   2026-11-30 12:00:00 | frank    | 192.168.1.88    | FAILED
+[OK]   2026-11-30 12:15:00 | frank    | 192.168.1.88    | FAILED
+[OK]   2026-11-30 12:30:00 | frank    | 192.168.1.88    | FAILED
+[OK]   2026-11-30 12:45:00 | frank    | 192.168.1.88    | FAILED
+[OK]   2026-11-30 13:00:00 | frank    | 192.168.1.88    | FAILED
 
 Summary
 -------
-Total lines read    : 68
-Valid entries       : 64
+Total lines read    : 79
+Valid entries       : 75
 Malformed (skipped) : 4
 Successful logins   : 37
-Failed logins       : 27
+Failed logins       : 38
 
-Suspicious IPs (5+ failed logins)
------------------------------------
-192.168.1.66    7 failed attempt(s)
-192.168.1.13    5 failed attempt(s)
+Failed logins by IP (top 5)
+---------------------------
+192.168.1.66    7
+192.168.1.77    6
+192.168.1.13    5
+192.168.1.88    5
+192.168.1.12    3
+
+Burst detection (5+ failures within 2 minutes)
+----------------------------------------------
+[ALERT] 192.168.1.66: 7 failures between 2026-11-30 09:05:01 and 2026-11-30 09:05:49
+[ALERT] 192.168.1.77: 6 failures between 2026-11-30 09:20:03 and 2026-11-30 09:21:03
+[OK]    192.168.1.13: 5 total failures, but none within 2 minutes
+[OK]    192.168.1.88: 5 total failures, but none within 2 minutes
+
+Password-spray detection (4+ usernames within 2 minutes)
+--------------------------------------------------------
+[ALERT] 192.168.1.77: 5 usernames across 6 failures between 2026-11-30 09:20:03 and 2026-11-30 09:21:03
+        users: alice, bob, carol, dave, erin

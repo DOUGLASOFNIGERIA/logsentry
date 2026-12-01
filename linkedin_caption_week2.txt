@@ -1,0 +1,14 @@
+🚀 Week 2 of my remote cybersecurity internship at @SkillMe is done! Here's my milestone for 'LogSentry Brute-force Login Detector'.
+
+What I did in Week 2
+• Implemented brute-force detection with a sliding time window in Python
+• Made detection thresholds configurable
+• Wrote tests for both suspicious and normal login patterns
+
+Here's a quick demo of it running 👇
+
+GitHub: https://github.com/DOUGLASOFNIGERIA/logsentry
+
+We're hiring tech interns. Apply for the remote cybersecurity internship at SkillMe: https://www.skill-me-intern.in/internships/cybersecurity?utm_source=linkedin&utm_medium=student_post&utm_campaign=week2&utm_content=cyber
+
+#SkillMe #CybersecurityInternship #Internship #CyberSecurity #BuildInPublic #LearningByDoing #TechInternship

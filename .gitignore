@@ -5,4 +5,6 @@ venv/
 .env
 .DS_Store
 Thumbs.db
-screenshots/*.html
+.pytest_cache/
+test_output_tmp.txt
+screenshots/**/*.html
